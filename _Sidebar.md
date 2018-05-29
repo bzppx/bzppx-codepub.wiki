@@ -1,5 +1,5 @@
 - 简介
-    - [组织介绍](introduce_organization.md)
+    - [组织介绍](https://github.com/bzppx/bzppx-codepub/wiki/introduce_organization)
     - [项目介绍](./introduce_codepub.md)
     - [贡献列表](./introduce_contribution.md)
 - 部署安装
